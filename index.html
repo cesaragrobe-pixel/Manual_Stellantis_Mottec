@@ -1,0 +1,836 @@
+<!doctype html>
+<html lang="pt-BR">
+
+<head>
+  <meta charset="UTF-8" />
+  <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Manual Definitivo T200 e T270 - Mottec</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&family=Montserrat:wght@700;800;900&display=swap"
+    rel="stylesheet">
+  <meta name="description"
+    content="Fature alto com motores T200/T270 Stellantis. Torne-se referência em mecânica moderna com manual técnico Mottec!">
+  <meta name="google-site-verification" content="8KznXehetHynH4lH6xNMjYpXqF2PvL1R9j7g_MkH8E">
+</head>
+
+<body class="font-sans antialiased text-mottec-dark">
+  <div id="app" class="overflow-hidden">
+
+    <!-- BLOCK 1: HERO SECTION -->
+    <section class="relative bg-[#0d1b26] min-h-screen text-white overflow-hidden flex flex-col justify-center">
+      <!-- Background Effects -->
+      <div class="absolute inset-0 z-0">
+        <!-- Motor Background -->
+        <div
+          class="absolute inset-0 bg-[url('/assets/generated/engine_background_dark.webp')] bg-cover bg-center opacity-20 mix-blend-overlay blur-sm">
+        </div>
+
+        <div
+          class="absolute top-0 right-0 w-[600px] h-[600px] bg-mottec-orange/10 rounded-full blur-[120px] animate-pulse">
+        </div>
+        <div class="absolute bottom-0 left-0 w-[400px] h-[400px] bg-blue-500/10 rounded-full blur-[100px]"></div>
+        <!-- Hexagon Pattern Overlay -->
+
+      </div>
+
+      <!-- Navbar -->
+      <nav class="absolute top-0 w-full z-20 container mx-auto px-6 py-6 flex justify-between items-center">
+        <!-- Logo Moved to Hero Right Col -->
+        <div class="w-16 h-16"></div> <!-- Spacer/Placeholder if needed, or empty -->
+        <div class="hidden md:block">
+          <!-- CTA Removed -->
+        </div>
+      </nav>
+
+      <div
+        class="container mx-auto px-4 md:px-6 pt-16 md:pt-24 pb-8 md:pb-12 relative z-10 grid grid-cols-1 lg:grid-cols-2 gap-8 lg:gap-16 items-center">
+
+        <!-- Hero Content -->
+        <div class="gsap-hero-text space-y-4 md:space-y-8">
+          <!-- Badge Removed -->
+
+          <h1
+            class="pb-9 md:pb-0 text-4xl md:text-5xl font-black leading-none font-heading drop-shadow-2xl flex flex-col gap-2 md:gap-5 items-start">
+            <span>DOMINE OS</span>
+            <span>MOTORES</span>
+
+            <img src="/assets/Logo stellantis.webp" alt="Logo oficial Stellantis"
+              class="h-[290px] md:h-80 w-auto object-contain block brightness-0 invert relative z-0 -my-28 -ml-4 md:-my-28 md:ml-0">
+
+            <span
+              class="text-transparent bg-clip-text bg-gradient-to-r from-mottec-orange to-yellow-500 glow-text relative z-10">T200
+              e T270</span>
+          </h1>
+
+          <p
+            class="mt-4 text-base md:text-xl text-gray-300 border-l-4 border-mottec-orange pl-4 md:pl-6 leading-relaxed max-w-lg">
+            Acabe com a insegurança nos diagnósticos. O manual definitivo para o reparador que não quer perder dinheiro
+            na oficina.
+          </p>
+
+          <!-- New CTA Placement (without pricing) -->
+          <!-- CTA Moved to Right Col -->
+        </div>
+
+        <!-- VSL Section (Right Column) -->
+        <div class="relative gsap-hero-media mt-6 lg:mt-0 flex flex-col items-center gap-4 md:gap-8">
+          <!-- Mottec Logo (Moved here) -->
+          <img src="/assets/Logo Mottec - Alta definição.webp" alt="Logo Mottec Treinamentos Automotivos"
+            class="h-16 md:h-20 object-contain drop-shadow-xl animate-fade-in-down">
+
+          <!-- VSL Container -->
+          <div
+            class="w-full relative rounded-2xl overflow-hidden border-2 border-white/10 shadow-2xl bg-black/80 aspect-video group cursor-pointer hover:border-mottec-orange/50 transition-colors">
+            <iframe width="100%" height="100%"
+              src="https://www.youtube.com/embed/_ljXea906Cw?si=g7y8oJ_u2A&modestbranding=1&rel=0&controls=1&showinfo=0"
+              title="YouTube video player" frameborder="0"
+              allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+              referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+          </div>
+          <!-- Decorative Elements -->
+          <div
+            class="absolute -z-10 top-[-20px] right-[-20px] w-full h-full border border-mottec-orange/20 rounded-2xl">
+          </div>
+          <div
+            class="absolute -z-20 top-[-40px] right-[-40px] w-full h-full border border-mottec-orange/10 rounded-2xl">
+          </div>
+
+          <!-- CTA Button (Moved here) -->
+          <a href="#offer"
+            class="w-full md:w-auto px-10 py-5 bg-mottec-orange hover:bg-orange-600 text-white font-bold rounded-xl shadow-[0_0_30px_rgba(255,133,0,0.4)] transition-all transform hover:-translate-y-1 text-center uppercase tracking-wider text-sm md:text-base animate-pulse-slow">
+            QUERO ME TORNAR ESPECIALISTA
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- NEW BLOCK: LOGO STRIP (Mottec + Stellantis) -->
+    <section class="bg-[#111827] border-b border-gray-800 overflow-hidden pb-4">
+      <div class="container mx-auto px-6 flex flex-col items-center gap-0">
+
+        <!-- Top Row: Authority Connection -->
+        <div class="flex items-center gap-6 md:gap-8 -mb-10 -mt-12 relative z-0">
+          <img src="/assets/Logo Mottec - Alta definição.webp" loading="lazy"
+            class="h-7 md:h-9 w-auto object-contain brightness-0 invert" alt="Logo Mottec">
+          <span class="text-gray-600 text-2xl font-light">|</span>
+          <img src="/assets/Logo stellantis.webp" loading="lazy"
+            class="h-40 md:h-52 w-auto object-contain brightness-0 invert" alt="Logo Grupo Stellantis">
+        </div>
+
+        <!-- Text -->
+        <div class="text-center relative z-10 mb-2">
+          <p
+            class="text-[10px] md:text-xs text-mottec-orange font-bold uppercase tracking-[0.2em] bg-[#111827] px-4 inline-block">
+            A tecnologia Stellantis está presente nas seguintes marcas:
+          </p>
+        </div>
+
+        <!-- Bottom Row: Text + Brands -->
+        <div class="text-center w-full">
+          <div class="flex flex-wrap justify-center gap-4 md:gap-8 items-center -mt-6">
+            <img src="/assets/Logo fiat.webp" loading="lazy"
+              class="h-10 w-auto object-contain brightness-0 invert transition-all duration-300" alt="Logo Fiat">
+            <img src="/assets/Logo Jeep.webp" loading="lazy"
+              class="h-8 w-auto object-contain brightness-0 invert transition-all duration-300" alt="Logo Jeep">
+            <img src="/assets/Logo Peugeot.webp" loading="lazy"
+              class="h-36 w-auto object-contain grayscale brightness-200 contrast-125 transition-all duration-300"
+              alt="Logo Peugeot">
+            <img src="/assets/Logo citroen.webp" loading="lazy"
+              class="h-20 w-auto object-contain brightness-0 invert transition-all duration-300" alt="Logo Citroen">
+            <img src="/assets/Logo ram.webp" loading="lazy"
+              class="h-10 w-auto object-contain grayscale brightness-200 contrast-125 transition-all duration-300"
+              alt="Logo Ram">
+            <!-- Added missing brands -->
+            <img src="/assets/Logo Chrysler.webp" loading="lazy"
+              class="h-14 w-auto object-contain grayscale invert brightness-200 contrast-75 transition-all duration-300"
+              alt="Logo Chrysler">
+            <img src="/assets/Logo Dodge.webp" loading="lazy"
+              class="h-16 w-auto object-contain brightness-0 invert transition-all duration-300" alt="Logo Dodge">
+            <img src="/assets/Logo DS.webp" loading="lazy"
+              class="h-10 w-auto object-contain brightness-0 invert transition-all duration-300" alt="Logo DS">
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- BLOCK 2: PAIN POINTS -->
+    <section id="details" class="py-24 bg-gray-50">
+      <div class="container mx-auto px-6">
+        <div class="max-w-3xl mx-auto text-center mb-20 gsap-fade-up">
+          <h2 class="text-3xl md:text-5xl font-black text-[#1a3a52] mb-6">Cansado de bater cabeça com <br><span
+              class="text-mottec-orange">T200, T270 e MultiAir?</span></h2>
+          <div class="h-1.5 w-24 bg-mottec-orange mx-auto rounded-full"></div>
+        </div>
+
+        <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-6">
+          <!-- Pain Item 1 -->
+          <div
+            class="bg-white p-8 rounded-2xl shadow-xl shadow-mottec-orange/30 border-2 border-mottec-orange hover:shadow-2xl hover:shadow-mottec-orange/50 hover:-translate-y-2 hover:scale-[1.02] transition-all duration-300 gsap-stagger-up">
+            <div
+              class="w-12 h-12 bg-mottec-orange/10 text-mottec-orange rounded-lg flex items-center justify-center mb-4 text-2xl border border-mottec-orange/20">
+              ⚠️
+            </div>
+            <h3 class="font-bold text-lg mb-2">Insegurança no Diagnóstico</h3>
+            <p class="text-sm text-gray-600">Medo de errar e ter prejuízo trocando peças caras sem ter certeza absoluta
+              do defeito.</p>
+          </div>
+          <!-- Pain Item 2 -->
+          <div
+            class="bg-white p-8 rounded-2xl shadow-xl shadow-mottec-orange/30 border-2 border-mottec-orange hover:shadow-2xl hover:shadow-mottec-orange/50 hover:-translate-y-2 hover:scale-[1.02] transition-all duration-300 gsap-stagger-up">
+            <div
+              class="w-12 h-12 bg-mottec-orange/10 text-mottec-orange rounded-lg flex items-center justify-center mb-4 text-2xl border border-mottec-orange/20">
+              ⚙️
+            </div>
+            <h3 class="font-bold text-lg mb-2">O Mistério do MultiAir</h3>
+            <p class="text-sm text-gray-600">Dificuldade real em entender como funciona e como reparar o sistema
+              eletro-hidráulico.</p>
+          </div>
+          <!-- Pain Item 3 -->
+          <div
+            class="bg-white p-8 rounded-2xl shadow-xl shadow-mottec-orange/30 border-2 border-mottec-orange hover:shadow-2xl hover:shadow-mottec-orange/50 hover:-translate-y-2 hover:scale-[1.02] transition-all duration-300 gsap-stagger-up">
+            <div
+              class="w-12 h-12 bg-mottec-orange/10 text-mottec-orange rounded-lg flex items-center justify-center mb-4 text-2xl border border-mottec-orange/20">
+              📈
+            </div>
+            <h3 class="font-bold text-lg mb-2">Invasão da Tecnologia</h3>
+            <p class="text-sm text-gray-600">A sensação de que esses carros estão "invadindo" sua oficina e você está
+              ficando para trás.</p>
+          </div>
+          <!-- Pain Item 4 -->
+          <div
+            class="bg-white p-8 rounded-2xl shadow-xl shadow-mottec-orange/30 border-2 border-mottec-orange hover:shadow-2xl hover:shadow-mottec-orange/50 hover:-translate-y-2 hover:scale-[1.02] transition-all duration-300 gsap-stagger-up">
+            <div
+              class="w-12 h-12 bg-mottec-orange/10 text-mottec-orange rounded-lg flex items-center justify-center mb-4 text-2xl border border-mottec-orange/20">
+              💸
+            </div>
+            <h3 class="font-bold text-lg mb-2">Prejuízo com Retrabalho</h3>
+            <p class="text-sm text-gray-600">Perder tempo e dinheiro refazendo serviços por falta de informação técnica
+              precisa.</p>
+          </div>
+        </div>
+
+        <div class="text-center mt-12 gsap-fade-up">
+          <p class="text-xl text-gray-500 font-medium">Se essa é a sua realidade, nós temos a <span
+              class="text-mottec-dark font-bold border-b-2 border-mottec-orange">solução definitiva.</span></p>
+        </div>
+
+        <!-- CTA Button -->
+        <div class="text-center mt-8">
+          <a href="#offer"
+            class="inline-block px-10 py-5 bg-mottec-orange hover:bg-orange-600 text-white font-bold rounded-xl shadow-[0_0_30px_rgba(255,133,0,0.4)] transition-all transform hover:-translate-y-1 uppercase tracking-wider text-sm md:text-base">
+            QUERO O MANUAL AGORA
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- BLOCK 3: PRODUCT PRESENTATION -->
+    <section class="py-20 md:py-24 relative overflow-hidden bg-gray-200">
+      <div class="container mx-auto px-4 md:px-6 grid lg:grid-cols-2 gap-8 lg:gap-16 items-center overflow-hidden">
+
+        <!-- Left: Modern 3D Mockup -->
+        <div class="flex justify-center items-center gsap-product-reveal mt-6 md:mt-0">
+          <img src="/assets/Mockup.webp" loading="lazy"
+            alt="Mockup do Manual Definitivo T200 e T270 exibido em notebook, tablet e celular"
+            class="w-full max-w-none h-auto relative z-10 transition-transform duration-500"
+            style="transform: scale(1.4);">
+        </div>
+
+        <!-- Right: Benefits -->
+        <div class="space-y-4 md:space-y-8">
+          <h2 class="text-xl md:text-5xl font-bold font-heading text-mottec-dark">Manual Definitivo <br> <span
+              class="text-mottec-orange">T200 e T270</span></h2>
+
+          <p class="text-sm md:text-lg text-gray-600 leading-relaxed">
+            Chegou a ferramenta que faltava na sua bancada. Um guia visual, direto ao ponto e 100% focado na realidade
+            da oficina mecânica. Não é teoria de engenharia, é <strong class="text-mottec-dark">prática de
+              reparação.</strong>
+          </p>
+
+          <ul class="space-y-4">
+            <li class="flex items-start gap-3">
+              <div
+                class="mt-1 min-w-[24px] h-6 bg-mottec-orange text-white rounded-full flex items-center justify-center text-sm font-bold shadow-lg shadow-mottec-orange/30">
+                ✓</div>
+              <span class="text-gray-700">Passo a passo visual para entender o sistema <strong>MultiAir</strong>.</span>
+            </li>
+            <li class="flex items-start gap-3">
+              <div
+                class="mt-1 min-w-[24px] h-6 bg-mottec-orange text-white rounded-full flex items-center justify-center text-sm font-bold shadow-lg shadow-mottec-orange/30">
+                ✓</div>
+              <span class="text-gray-700">Mapeamento de <strong>defeitos crônicos</strong> e como resolver.</span>
+            </li>
+            <li class="flex items-start gap-3">
+              <div
+                class="mt-1 min-w-[24px] h-6 bg-mottec-orange text-white rounded-full flex items-center justify-center text-sm font-bold shadow-lg shadow-mottec-orange/30">
+                ✓</div>
+              <span class="text-gray-700">Conteúdo validado em mais de <strong>50 turmas presenciais</strong> pelo
+                Brasil.</span>
+            </li>
+          </ul>
+
+          <div class="pt-4">
+            <a href="#offer"
+              class="inline-flex items-center gap-2 text-mottec-orange font-bold uppercase tracking-widest text-sm hover:underline hover:gap-4 transition-all">
+              Ver Conteúdo Completo <span class="text-lg">→</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- BLOCK 4: WHAT YOU WILL MASTER -->
+    <section class="py-20 relative overflow-hidden bg-gray-900">
+      <!-- Background Image -->
+      <div class="absolute inset-0 z-0">
+        <div class="absolute inset-0 bg-[url('/assets/multiair-2.webp')] bg-cover bg-center opacity-40 blur-sm"></div>
+        <div class="absolute inset-0 bg-gradient-to-b from-gray-900 via-gray-900/60 to-gray-900"></div>
+      </div>
+
+      <div class="container mx-auto px-6 relative z-10">
+        <div class="text-center mb-16 gsap-fade-up">
+          <h2 class="text-3xl md:text-4xl font-bold text-white mb-4">O que você vai <span
+              class="text-mottec-orange">dominar</span></h2>
+          <div class="h-1 w-20 bg-mottec-orange mx-auto rounded-full"></div>
+        </div>
+
+        <div class="grid md:grid-cols-2 gap-x-12 gap-y-6 max-w-4xl mx-auto">
+          <!-- List Items -->
+          <div
+            class="flex gap-4 p-4 rounded-xl hover:bg-gray-800/50 hover:shadow-md transition-all duration-300 border border-transparent hover:border-gray-700 gsap-stagger-content">
+            <div class="text-mottec-orange text-xl">⚡</div>
+            <div>
+              <h3 class="font-bold text-lg text-white">Módulo MultiAir</h3>
+              <p class="text-sm text-gray-400">Entenda o funcionamento real do coração eletro-hidráulico desses motores.
+              </p>
+            </div>
+          </div>
+
+          <div
+            class="flex gap-4 p-4 rounded-xl hover:bg-gray-800/50 hover:shadow-md transition-all duration-300 border border-transparent hover:border-gray-700 gsap-stagger-content">
+            <div class="text-mottec-orange text-xl">🔍</div>
+            <div>
+              <h3 class="font-bold text-lg text-white">Diagnóstico Rápido</h3>
+              <p class="text-sm text-gray-400">Identifique defeitos comuns sem perder horas testando componentes
+                aleatórios.</p>
+            </div>
+          </div>
+
+          <div
+            class="flex gap-4 p-4 rounded-xl hover:bg-gray-800/50 hover:shadow-md transition-all duration-300 border border-transparent hover:border-gray-700 gsap-stagger-content">
+            <div class="text-mottec-orange text-xl">🔧</div>
+            <div>
+              <h3 class="font-bold text-lg text-white">Sincronismo & Distribuição</h3>
+              <p class="text-sm text-gray-400">Domine o sistema de correias e correntes e evite atropelamento de
+                válvulas.</p>
+            </div>
+          </div>
+
+          <div
+            class="flex gap-4 p-4 rounded-xl hover:bg-gray-800/50 hover:shadow-md transition-all duration-300 border border-transparent hover:border-gray-700 gsap-stagger-content">
+            <div class="text-mottec-orange text-xl">💧</div>
+            <div>
+              <h3 class="font-bold text-lg text-white">Lubrificação & Arrefecimento</h3>
+              <p class="text-sm text-gray-400">Os segredos da pressão de óleo e do sistema de duplo arrefecimento.</p>
+            </div>
+          </div>
+
+          <div
+            class="flex gap-4 p-4 rounded-xl hover:bg-gray-800/50 hover:shadow-md transition-all duration-300 border border-transparent hover:border-gray-700 gsap-stagger-content">
+            <div class="text-mottec-orange text-xl">🎯</div>
+            <div>
+              <h3 class="font-bold text-lg text-white">Injeção Direta</h3>
+              <p class="text-sm text-gray-400">Procedimentos seguros para trabalhar com alta pressão de combustível.</p>
+            </div>
+          </div>
+
+          <div
+            class="flex gap-4 p-4 rounded-xl hover:bg-gray-800/50 hover:shadow-md transition-all duration-300 border border-transparent hover:border-gray-700 gsap-stagger-content">
+            <div class="text-mottec-orange text-xl">🚫</div>
+            <div>
+              <h3 class="font-bold text-lg text-white">Prevenção de Erros</h3>
+              <p class="text-sm text-gray-400">Saiba o que NÃO fazer para não gerar prejuízos gigantescos na oficina.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- CTA Button -->
+      <div class="text-center mt-12">
+        <a href="#offer"
+          class="inline-block px-10 py-5 bg-mottec-orange hover:bg-orange-600 text-white font-bold rounded-xl shadow-[0_0_30px_rgba(255,133,0,0.4)] transition-all transform hover:-translate-y-1 uppercase tracking-wider text-sm md:text-base">
+          QUERO MEU ACESSO AGORA
+        </a>
+      </div>
+    </section>
+
+    <!-- BLOCK 5: TARGET AUDIENCE -->
+    <section class="py-20 bg-mottec-dark text-white relative overflow-hidden">
+      <!-- Background Pattern -->
+      <!-- Background Pattern -->
+      <div class="absolute inset-0 animate-gradient-bg"></div>
+
+      <div class="container mx-auto px-6 relative z-10">
+        <div class="text-center mb-16 gsap-fade-up">
+          <h2 class="text-3xl md:text-4xl font-bold mb-4">Para quem este manual foi feito</h2>
+          <p class="text-mottec-orange font-medium text-lg">Desenvolvido pensando na rotina de quem põe a mão na graxa
+          </p>
+        </div>
+
+        <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-6">
+          <!-- Avatar Card 1 -->
+          <div
+            class="bg-white/5 backdrop-blur border-2 border-white p-6 rounded-2xl hover:bg-mottec-orange/20 transition-colors duration-300 gsap-stagger-audience shadow-lg shadow-mottec-orange/30">
+            <h3 class="font-bold text-xl mb-3 text-mottec-orange">Reparador Iniciante</h3>
+            <p class="text-sm text-gray-300">Que quer começar do jeito certo, sem vícios e com segurança técnica.</p>
+          </div>
+          <!-- Avatar Card 2 -->
+          <div
+            class="bg-white/5 backdrop-blur border-2 border-white p-6 rounded-2xl hover:bg-mottec-orange/20 transition-colors duration-300 gsap-stagger-audience shadow-lg shadow-mottec-orange/30">
+            <h3 class="font-bold text-xl mb-3 text-mottec-orange">Técnico Experiente</h3>
+            <p class="text-sm text-gray-300">Que precisa se atualizar para não perder serviço nos carros novos.</p>
+          </div>
+          <!-- Avatar Card 3 -->
+          <div
+            class="bg-white/5 backdrop-blur border-2 border-white p-6 rounded-2xl hover:bg-mottec-orange/20 transition-colors duration-300 gsap-stagger-audience shadow-lg shadow-mottec-orange/30">
+            <h3 class="font-bold text-xl mb-3 text-mottec-orange">Dono de Oficina</h3>
+            <p class="text-sm text-gray-300">Que quer sua equipe afiada e sua oficina como referência na região.</p>
+          </div>
+          <!-- Avatar Card 4 -->
+          <div
+            class="bg-white/5 backdrop-blur border-2 border-white p-6 rounded-2xl hover:bg-mottec-orange/20 transition-colors duration-300 gsap-stagger-audience shadow-lg shadow-mottec-orange/30">
+            <h3 class="font-bold text-xl mb-3 text-mottec-orange">O Profissional</h3>
+            <p class="text-sm text-gray-300">Que não aceita 'achismo' e busca conhecimento técnico de verdade.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- BLOCK 6: INSTRUCTOR BIO -->
+    <section class="py-20 bg-white overflow-hidden">
+      <div class="container mx-auto px-6">
+        <div
+          class="bg-gray-50 rounded-3xl p-8 md:p-12 flex flex-col md:flex-row items-center gap-12 border border-gray-100 shadow-xl shadow-gray-200/50">
+
+          <!-- Content -->
+          <div class="flex-1 order-2 md:order-1 space-y-6 gsap-bio-content">
+            <div class="inline-block px-3 py-1 bg-black text-white text-xs font-bold rounded uppercase tracking-widest">
+              O Instrutor</div>
+            <h2 class="text-3xl md:text-5xl font-bold font-heading text-mottec-dark">Charles Wolschick</h2>
+            <div class="space-y-2">
+              <p class="text-lg text-gray-600 font-medium flex items-center gap-2">
+                <span class="text-mottec-orange">•</span> Fundador da Mottec Treinamentos Automotivos
+              </p>
+              <p class="text-lg text-gray-600 font-medium flex items-center gap-2">
+                <span class="text-mottec-orange">•</span> Proprietário da Tecnocenter Soluções Automotivas
+              </p>
+            </div>
+
+            <div class="space-y-4 pt-4">
+              <div class="flex items-center gap-4">
+                <div
+                  class="w-12 h-12 bg-mottec-orange/10 rounded-full flex items-center justify-center text-mottec-orange font-bold text-xl">
+                  30</div>
+                <p class="text-gray-700 font-medium">Anos de experiência de chão de oficina.</p>
+              </div>
+              <div class="flex items-center gap-4">
+                <div
+                  class="w-12 h-12 bg-mottec-orange/10 rounded-full flex items-center justify-center text-mottec-orange font-bold text-xl">
+                  🎓</div>
+                <p class="text-gray-700 font-medium">Instrutor e palestrante referência desde 2017.</p>
+              </div>
+              <div class="flex items-center gap-4">
+                <div
+                  class="w-12 h-12 bg-mottec-orange/10 rounded-full flex items-center justify-center text-mottec-orange font-bold text-xl">
+                  🇧🇷</div>
+                <p class="text-gray-700 font-medium">+50 turmas presenciais T200/T270 pelo Brasil.</p>
+              </div>
+              <div class="flex items-center gap-4">
+                <div
+                  class="w-12 h-12 bg-mottec-orange/10 rounded-full flex items-center justify-center text-mottec-orange font-bold text-xl">
+                  🎤</div>
+                <p class="text-gray-700 font-medium">Palestrante em eventos como Oficina Brasil Conecta e CBRA –
+                  Circuito Brasil Automotivo.</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Image -->
+          <div class="flex-1 order-1 md:order-2 flex justify-center gsap-bio-image">
+            <div class="relative w-72 h-72 md:w-96 md:h-96">
+              <div class="absolute inset-0 bg-mottec-orange rounded-full opacity-10 translate-x-4 translate-y-4"></div>
+              <div
+                class="w-full h-full rounded-full border-4 border-white shadow-2xl relative z-10 overflow-hidden bg-[#dbd9cd]">
+                <!-- Main Image -->
+                <img src="/assets/Foto Charles.webp" alt="Instrutor Charles Wolschick" loading="lazy"
+                  class="relative w-full h-full object-contain z-10">
+              </div>
+              <!-- Badge -->
+              <div class="absolute bottom-4 right-4 z-20 bg-white p-2 rounded-lg shadow-lg flex items-center gap-2">
+                <img src="/assets/Logo Mottec - Alta definição.png" class="h-6 w-auto" alt="Mottec">
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- BLOCK 7: BONUSES -->
+    <section class="py-20 bg-gray-600 text-white relative overflow-hidden">
+      <div class="absolute inset-0 animate-gradient-bg"></div>
+      <div class="container mx-auto px-6 relative z-10">
+        <div class="text-center mb-16 gsap-fade-up">
+          <h2 class="text-3xl md:text-5xl font-bold mb-4 font-heading">Bônus Exclusivos</h2>
+          <p class="text-mottec-orange text-lg">Para acelerar ainda mais seus resultados</p>
+        </div>
+
+        <div class="grid md:grid-cols-2 gap-8 max-w-4xl mx-auto">
+          <!-- Bonus 1 -->
+          <div
+            class="bg-gray-900 border-2 border-mottec-orange p-8 rounded-2xl shadow-lg hover:shadow-2xl hover:shadow-mottec-orange/20 hover:scale-105 transition-all duration-300 group cursor-default gsap-stagger-bonus">
+            <div class="flex items-center gap-4 mb-4">
+              <div class="text-4xl group-hover:scale-110 transition-transform duration-300">📘</div>
+              <span class="text-yellow-400 font-black uppercase text-lg">BÔNUS 1</span>
+            </div>
+            <h3 class="text-xl font-bold mb-2">Guia do Cliente</h3>
+            <p class="text-gray-400 text-sm">Um material pronto para você entregar para seu cliente, explicando como
+              cuidar do motor T200/T270. Gere valor e fidelize.</p>
+          </div>
+          <!-- Bonus 2 -->
+          <div
+            class="bg-gray-900 border-2 border-mottec-orange p-8 rounded-2xl shadow-lg hover:shadow-2xl hover:shadow-mottec-orange/20 hover:scale-105 transition-all duration-300 group cursor-default gsap-stagger-bonus">
+            <div class="flex items-center gap-4 mb-4">
+              <div class="text-4xl group-hover:scale-110 transition-transform duration-300">🎬</div>
+              <span class="text-yellow-400 font-black uppercase text-lg">BÔNUS 2</span>
+            </div>
+            <h3 class="text-xl font-bold mb-2">Super Aula MultiAir</h3>
+            <p class="text-gray-400 text-sm">Uma aula em vídeo focada exclusivamente no sistema MultiAir, dissecando os
+              principais problemas e causas.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- BLOCK 8: SOCIAL PROOF SWIPER -->
+    <section class="py-20 bg-gray-900 overflow-hidden transition-all duration-300 relative z-10">
+      <div class="container mx-auto px-6 mb-12 text-center">
+        <h2 class="text-3xl font-bold text-white">O que os reparadores dizem</h2>
+        <p class="text-gray-400 mt-2">Arraste para ver mais depoimentos</p>
+      </div>
+
+      <!-- Swiper Implementation -->
+      <!-- Swiper Implementation -->
+      <div class="swiper mySwiper w-full pt-12 pb-24">
+        <div class="swiper-wrapper">
+          <div class="swiper-slide w-32"><img src="/assets/Depoimento - 01.webp" loading="lazy" alt="Depoimento 01"
+              class="rounded-lg shadow-md w-full">
+          </div>
+          <div class="swiper-slide w-32"><img src="/assets/Depoimento - 02.webp" loading="lazy" alt="Depoimento 02"
+              class="rounded-lg shadow-md w-full">
+          </div>
+          <div class="swiper-slide w-32"><img src="/assets/Depoimento - 03.webp" loading="lazy" alt="Depoimento 03"
+              class="rounded-lg shadow-md w-full">
+          </div>
+          <div class="swiper-slide w-32"><img src="/assets/Depoimento - 04.webp" loading="lazy" alt="Depoimento 04"
+              class="rounded-lg shadow-md w-full">
+          </div>
+          <div class="swiper-slide w-32"><img src="/assets/Depoimento - 05.webp" loading="lazy" alt="Depoimento 05"
+              class="rounded-lg shadow-md w-full">
+          </div>
+          <div class="swiper-slide w-32"><img src="/assets/Depoimento - 06.webp" loading="lazy" alt="Depoimento 06"
+              class="rounded-lg shadow-md w-full">
+          </div>
+          <div class="swiper-slide w-32"><img src="/assets/Depoimento - 07.webp" loading="lazy" alt="Depoimento 07"
+              class="rounded-lg shadow-md w-full">
+          </div>
+          <div class="swiper-slide w-32"><img src="/assets/Depoimento - 08.webp" loading="lazy" alt="Depoimento 08"
+              class="rounded-lg shadow-md w-full">
+          </div>
+          <div class="swiper-slide w-32"><img src="/assets/Depoimento - 09.webp" loading="lazy" alt="Depoimento 09"
+              class="rounded-lg shadow-md w-full">
+          </div>
+          <div class="swiper-slide w-32"><img src="/assets/Depoimento - 10.webp" loading="lazy" alt="Depoimento 10"
+              class="rounded-lg shadow-md w-full">
+          </div>
+        </div>
+      </div>
+      <!-- Pagination Moved Outside -->
+      <div id="pagination-custom"
+        class="swiper-pagination w-full flex justify-center mt-8 !relative !bottom-auto !left-auto"></div>
+    </section>
+
+    <!-- BLOCK 9: VIDEO REELS -->
+    <!-- BLOCK 9: VIDEO REELS (HIDDEN) -->
+    <!--
+    <section class="py-20 bg-gray-50">
+      <div class="container mx-auto px-6 text-center">
+        <h2 class="text-3xl font-bold text-mottec-dark mb-12">Depoimentos em Vídeo</h2>
+        <div class="grid md:grid-cols-4 gap-6">
+         
+          <div
+            class="aspect-[9/16] bg-black rounded-2xl relative overflow-hidden group cursor-pointer border-2 border-mottec-orange shadow-xl shadow-mottec-orange/40 gsap-stagger-reel">
+            <div class="absolute inset-0 flex items-center justify-center">
+              <div
+                class="w-12 h-12 bg-white/20 backdrop-blur rounded-full flex items-center justify-center group-hover:scale-110 transition-transform">
+                <div class="text-white text-2xl">▶</div>
+              </div>
+            </div>
+            <div class="absolute bottom-0 left-0 right-0 p-4 bg-gradient-to-t from-black/80 to-transparent">
+              <p class="text-white text-sm font-bold">Feedback Turma SP</p>
+            </div>
+          </div>
+        
+          <div
+            class="aspect-[9/16] bg-black rounded-2xl relative overflow-hidden group cursor-pointer border-2 border-mottec-orange shadow-xl shadow-mottec-orange/40 gsap-stagger-reel">
+            <div class="absolute inset-0 flex items-center justify-center">
+              <div
+                class="w-12 h-12 bg-white/20 backdrop-blur rounded-full flex items-center justify-center group-hover:scale-110 transition-transform">
+                <div class="text-white text-2xl">▶</div>
+              </div>
+            </div>
+          </div>
+         
+          <div
+            class="aspect-[9/16] bg-black rounded-2xl relative overflow-hidden group cursor-pointer border-2 border-mottec-orange shadow-xl shadow-mottec-orange/40 gsap-stagger-reel">
+            <div class="absolute inset-0 flex items-center justify-center">
+              <div
+                class="w-12 h-12 bg-white/20 backdrop-blur rounded-full flex items-center justify-center group-hover:scale-110 transition-transform">
+                <div class="text-white text-2xl">▶</div>
+              </div>
+            </div>
+          </div>
+          
+          <div
+            class="aspect-[9/16] bg-black rounded-2xl relative overflow-hidden group cursor-pointer border-2 border-mottec-orange shadow-xl shadow-mottec-orange/40 gsap-stagger-reel">
+            <div class="absolute inset-0 flex items-center justify-center">
+              <div
+                class="w-12 h-12 bg-white/20 backdrop-blur rounded-full flex items-center justify-center group-hover:scale-110 transition-transform">
+                <div class="text-white text-2xl">▶</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    -->
+
+    <!-- BLOCK 10: PRICING / OFFER (Moved here) -->
+    <section id="offer" class="py-24 bg-[#0d1b26] relative overflow-hidden">
+      <div class="absolute inset-0 bg-mottec-orange/5 radial-gradient opacity-20"></div>
+      <div class="container mx-auto px-6 relative z-10 text-center">
+
+        <div
+          class="max-w-4xl mx-auto bg-white/5 backdrop-blur-xl border-2 border-mottec-orange rounded-3xl p-8 md:p-12 shadow-2xl shadow-mottec-orange/40 gsap-fade-up">
+          <span
+            class="inline-block px-4 py-1 rounded-full bg-green-500/20 text-green-400 font-bold tracking-widest text-sm mb-6 border border-green-500/30">OFERTA
+            ESPECIAL</span>
+
+          <h2 class="text-4xl md:text-5xl font-black text-white mb-6">Comece Agora Mesmo</h2>
+
+          <div class="flex flex-col justify-center items-center gap-2 mb-12">
+            <div class="text-red-600 text-3xl scratch-through">De R$ 689,00
+            </div>
+            <div class="text-6xl font-black text-white tracking-tighter">
+              <span class="text-2xl align-top text-gray-400 font-medium">por R$</span> 197,<span
+                class="text-4xl">70</span>
+            </div>
+            <div class="text-gray-300 text-lg font-medium">ou 12 vezes de <span class="text-white font-bold text-2xl">R$
+                20,33</span> no cartão</div>
+          </div>
+
+          <div class="grid md:grid-cols-2 gap-8 text-left mb-12 max-w-2xl mx-auto">
+            <ul class="space-y-3">
+              <li class="flex items-center gap-3 text-gray-300"><span class="text-mottec-orange">✓</span> Acesso
+                Vitalício</li>
+              <li class="flex items-center gap-3 text-gray-300"><span class="text-mottec-orange">✓</span> Use em
+                Desktop, Celular ou Tablet</li>
+              <li class="flex items-center gap-3 text-gray-300"><span class="text-mottec-orange">✓</span> Atualizações
+                Inclusas</li>
+            </ul>
+            <ul class="space-y-3">
+              <li class="flex items-center gap-3 text-gray-300"><span class="text-mottec-orange">✓</span> Bônus
+                Exclusivos</li>
+              <li class="flex items-center gap-3 text-gray-300"><span class="text-mottec-orange">✓</span> Garantia de 7
+                Dias</li>
+            </ul>
+          </div>
+
+          <a href="https://payfast.greenn.com.br/151886" target="_blank"
+            class="inline-block w-full md:w-auto px-12 py-6 bg-mottec-orange hover:bg-orange-600 text-white font-bold text-xl rounded-2xl shadow-xl hover:shadow-2xl hover:scale-105 transition-all duration-300 uppercase tracking-wide">
+            BAIXE AGORA
+          </a>
+
+          <div class="mt-8 flex flex-col justify-center items-center gap-2">
+            <span class="text-sm text-gray-300 font-medium">Pagamento seguro via</span>
+            <img src="/assets/greenn.webp" loading="lazy" alt="Logo Green" class="h-8 rounded">
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- BLOCK 11: GUARANTEE -->
+    <section
+      class="py-16 bg-gradient-to-br from-yellow-300 to-amber-400 border-y border-yellow-500 relative overflow-hidden">
+      <!-- Decorator -->
+      <div class="absolute -right-20 -top-20 w-64 h-64 bg-white/20 rounded-full blur-3xl"></div>
+
+      <div class="container mx-auto px-6 relative z-10">
+        <div class="flex flex-col md:flex-row items-center justify-center gap-12 max-w-4xl mx-auto">
+          <!-- Text Side -->
+          <div class="flex-1 text-center md:text-left gsap-fade-up">
+            <h2 class="text-3xl md:text-4xl font-black text-gray-900 mb-4">
+              Garantia de 7 Dias
+            </h2>
+            <p class="text-gray-600 text-lg md:text-xl leading-relaxed font-bold">
+              O risco é todo nosso. Se você não gostar do Manual, devolvemos 100% do seu dinheiro. Sem letras
+              miúdas.
+            </p>
+            <div class="mt-6 flex items-center justify-center md:justify-start gap-2 text-blue-900 font-bold text-lg">
+              <span>🛡️</span>
+              <span>Sua satisfação garantida ou seu dinheiro de volta</span>
+            </div>
+          </div>
+
+          <!-- Seal Side -->
+          <div class="flex-shrink-0 gsap-fade-up" data-delay="0.2">
+            <div class="relative group">
+              <!-- Glow Effect -->
+              <div
+                class="absolute inset-0 bg-mottec-orange/20 rounded-full blur-xl group-hover:bg-mottec-orange/40 transition-all duration-500">
+              </div>
+
+              <!-- SVG Seal -->
+              <svg
+                class="w-64 h-64 relative z-10 drop-shadow-2xl transform group-hover:scale-105 transition-transform duration-500"
+                viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg">
+                <!-- Rotating Text Ring -->
+                <g class="origin-center animate-[spin_10s_linear_infinite]">
+                  <path id="curve" d="M100,20 a80,80 0 1,1 0,160 a80,80 0 1,1 0,-160" fill="none" />
+                  <text class="fill-mottec-dark font-bold text-[13px] uppercase tracking-[3px]">
+                    <textPath href="#curve" startOffset="0%">
+                      Garantia de Satisfação • Risco Zero • Mottec •
+                    </textPath>
+                  </text>
+                </g>
+
+                <!-- Inner Circle -->
+                <circle cx="100" cy="100" r="65" class="fill-mottec-orange shadow-inner" />
+                <circle cx="100" cy="100" r="60" class="fill-white" />
+
+                <!-- 7 Days Text -->
+                <text x="50%" y="45%" dominant-baseline="middle" text-anchor="middle"
+                  class="fill-mottec-dark font-black text-5xl">7</text>
+                <text x="50%" y="65%" dominant-baseline="middle" text-anchor="middle"
+                  class="fill-mottec-orange font-bold text-xl uppercase tracking-widest">Dias</text>
+
+                <!-- Ribbon -->
+                <path d="M40 140 L100 170 L160 140 L100 155 Z" class="fill-mottec-dark opacity-90" />
+              </svg>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- BLOCK 12: FAQ -->
+    <section class="py-20 bg-white">
+      <div class="container mx-auto px-6 max-w-3xl">
+        <h2 class="text-3xl font-bold text-center text-mottec-dark mb-12">Perguntas Frequentes</h2>
+
+        <div class="space-y-4 gsap-fade-up">
+          <!-- FAQ Item 1 -->
+          <details
+            class="group bg-gray-50 border-2 border-mottec-orange rounded-xl overflow-hidden transition-all duration-300 open:shadow-md shadow-mottec-orange/30">
+            <summary
+              class="flex justify-between items-center p-6 cursor-pointer list-none font-bold text-lg text-mottec-dark hover:bg-gray-100 transition-colors">
+              <span>O conteúdo é indicado para quem está começando na linha T200/T270?</span>
+              <span
+                class="text-mottec-orange transform group-open:rotate-180 transition-transform duration-300">▼</span>
+            </summary>
+            <div class="px-6 pb-6 text-gray-600 animate-slide-down">
+              Com certeza, do básico ao avançado! Serve tanto para quem ainda não tem experiência com essa família de
+              motores quanto para quem já trabalha com eles e quer melhorar.
+            </div>
+          </details>
+
+          <!-- FAQ Item 2 -->
+          <details
+            class="group bg-gray-50 border-2 border-mottec-orange rounded-xl overflow-hidden transition-all duration-300 open:shadow-md shadow-mottec-orange/30">
+            <summary
+              class="flex justify-between items-center p-6 cursor-pointer list-none font-bold text-lg text-mottec-dark hover:bg-gray-100 transition-colors">
+              <span>Como recebo o Manual e os bônus depois da compra?</span>
+              <span
+                class="text-mottec-orange transform group-open:rotate-180 transition-transform duration-300">▼</span>
+            </summary>
+            <div class="px-6 pb-6 text-gray-600 animate-slide-down">
+              Depois da confirmação do pagamento na plataforma, você recebe um e-mail com o acesso à área de membros,
+              onde poderá utilizar o manual e todos os bônus.
+            </div>
+          </details>
+
+          <!-- FAQ Item 3 -->
+          <details
+            class="group bg-gray-50 border-2 border-mottec-orange rounded-xl overflow-hidden transition-all duration-300 open:shadow-md shadow-mottec-orange/30">
+            <summary
+              class="flex justify-between items-center p-6 cursor-pointer list-none font-bold text-lg text-mottec-dark hover:bg-gray-100 transition-colors">
+              <span>Por quanto tempo tenho acesso ao conteúdo?</span>
+              <span
+                class="text-mottec-orange transform group-open:rotate-180 transition-transform duration-300">▼</span>
+            </summary>
+            <div class="px-6 pb-6 text-gray-600 animate-slide-down">
+              Seu acesso é vitalício.
+            </div>
+          </details>
+
+          <!-- FAQ Item 4 -->
+          <details
+            class="group bg-gray-50 border-2 border-mottec-orange rounded-xl overflow-hidden transition-all duration-300 open:shadow-md shadow-mottec-orange/30">
+            <summary
+              class="flex justify-between items-center p-6 cursor-pointer list-none font-bold text-lg text-mottec-dark hover:bg-gray-100 transition-colors">
+              <span>Consigo estudar pelo celular?</span>
+              <span
+                class="text-mottec-orange transform group-open:rotate-180 transition-transform duration-300">▼</span>
+            </summary>
+            <div class="px-6 pb-6 text-gray-600 animate-slide-down">
+              Sim, você pode estudar pelo celular, tablet ou computador, como preferir.
+            </div>
+          </details>
+
+          <!-- FAQ Item 5 -->
+          <details
+            class="group bg-gray-50 border-2 border-mottec-orange rounded-xl overflow-hidden transition-all duration-300 open:shadow-md shadow-mottec-orange/30">
+            <summary
+              class="flex justify-between items-center p-6 cursor-pointer list-none font-bold text-lg text-mottec-dark hover:bg-gray-100 transition-colors">
+              <span>Quais são as formas de pagamento disponíveis?</span>
+              <span
+                class="text-mottec-orange transform group-open:rotate-180 transition-transform duration-300">▼</span>
+            </summary>
+            <div class="px-6 pb-6 text-gray-600 animate-slide-down">
+              Cartão de crédito (em até 12x) e Pix.
+            </div>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="bg-[#0d1b26] border-t border-gray-800 py-12">
+      <div class="container mx-auto px-6 flex flex-col items-center gap-6 text-center">
+        <img src="/assets/Logo Mottec - Alta definição.webp" loading="lazy" alt="Logo Mottec Rodapé"
+          class="h-10 w-auto brightness-0 invert opacity-90">
+        <p class="text-white text-sm font-medium opacity-80">
+          &copy; 2025 Mottec Treinamentos. Todos os direitos reservados.
+        </p>
+      </div>
+    </footer>
+  </div>
+  <script type="module" src="/src/main.js"></script>
+</body>
+
+</html>
+```
