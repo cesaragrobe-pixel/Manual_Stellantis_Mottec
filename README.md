@@ -94,3 +94,5 @@ Acesse: `http://localhost:5173`
 ## 📝 Licença
 
 Projeto privado - MOTTEC © 2024
+Teste Cloudflare Pages
+
